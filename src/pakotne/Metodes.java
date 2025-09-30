@@ -1,5 +1,53 @@
 package pakotne;
 
-public class Metodes {
+import java.util.regex.Pattern;
 
+import javax.swing.JOptionPane;
+
+/*/uzdevumi :
+1. Programas kods jēgpilni ir izdalīts metodēs
+2. Programmas kods jēgpilni ir izdalīts vismaz divās atsevišķās klasēs
+3. Programmā ieviesta galvenā izvēlne un nodrošināta sekojoša funkcionalitāte: Ievadīt audzēkņus,
+Ievadīt kritērijus, Ievadīt kritēriju svarus, Ievadīt vērtējumus, Labot kritēriju, Labot kritērija svaru,
+Labot iegūto vērtējumu, Aprēķināt gala vērtējumu, Saglabāt rezultātus failā, Nolasīt rezultatus no
+faila
+4. Jāizveido visas iespējamas parbaudes ievadītajiem datiem.
+
+*/
+public class Metodes {
+	public	static String ievade;
+	static String virknesParbaude(String zinojums, String noklusejums) {
+		String virkne;
+		do {
+			virkne = JOptionPane.showInputDialog(zinojums, noklusejums);
+			if(virkne == null)
+				return null;
+		}while(!Pattern.matches("^[\\p{L} .]+$", virkne));
+		return virkne;
+	}
+	public	static int skaitlaParbaude(String zinojums, int min, int max) {
+		int skaitlis;
+		while(true) {
+			ievade = JOptionPane.showInputDialog(null, zinojums, 
+					"Datu ievade", JOptionPane.INFORMATION_MESSAGE); 
+			if(ievade == null)
+				return -1;
+			try {
+				skaitlis = Integer.parseInt(ievade);
+				if(skaitlis < min || skaitlis > max) {
+					JOptionPane.showMessageDialog(null, 
+					"Norādīts nederīgs intervāls", "Nekorekti dati",
+					JOptionPane.WARNING_MESSAGE);
+					continue;
+				}
+				
+				return skaitlis;
+			}catch(NumberFormatException e) {
+				JOptionPane.showMessageDialog(null,
+					"Netika ievadīts vesels skaitlis", "Nekorekti dati",
+					JOptionPane.WARNING_MESSAGE);
+			}
+		}
+	}
+	
 }
