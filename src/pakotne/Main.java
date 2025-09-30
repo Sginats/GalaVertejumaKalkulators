@@ -35,6 +35,9 @@ public class Main {
 		case 2:
 			Metodes.kriterijuIevade();
 			break;
+		case 3:
+			Metodes.kriterijuSvaraIevade();
+			break;
 		}
 		}while(true);
 	}

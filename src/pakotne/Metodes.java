@@ -83,4 +83,23 @@ public class Metodes {
 			} while(!kriteriji[i].matches("^[\\p{L} ]+$"));
 		}
 	}
+static void kriterijuSvaraIevade() {
+	int kritSk;
+	do {
+		kritSk = skaitlaParbaude("Kāds būs kritēriju skaits?", 1, Integer.MAX_VALUE);
+		if(kritSk == -1)
+			return;
+	}while(kritSk<1);
+	int[] kriterijaSvars = new int[kritSk];
+	int maxSvars = 100;
+	
+	for(int i=0; i<kriterijaSvars.length; i++) {
+		do {
+			kriterijaSvars[i] = skaitlaParbaude("Ievadi "+(i+1)+". kritērija svaru (max: "+maxSvars+")", 1, maxSvars);
+			if(kriterijaSvars[i] == -1)
+				return;
+		}while(kriterijaSvars[i]<1 || kriterijaSvars[i]>maxSvars);
+		maxSvars -= kriterijaSvars[i];
+	}
+}
 }
