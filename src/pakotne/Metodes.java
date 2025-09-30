@@ -60,9 +60,10 @@ public class Metodes {
 		
 		for(int i=0; i<studenti.length; i++) {
 			do {
-				studenti[i] = virknesParbaude("Ievadi "+(i+1)+". studentu", "");
+				studenti[i] = virknesParbaude("Ievadi "+(i+1)+". studentu vārdu", "");
 				if(studenti[i] == null)
 					return;
 			} while(!studenti[i].matches("^[\\p{L} ]+$"));
 		}
+}
 }
