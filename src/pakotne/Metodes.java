@@ -66,4 +66,21 @@ public class Metodes {
 			} while(!studenti[i].matches("^[\\p{L} ]+$"));
 		}
 }
+	static void kriterijuIevade() {
+		int kritSk;
+		do {
+			kritSk = skaitlaParbaude("Kāds būs kritēriju skaits?", 1, Integer.MAX_VALUE);
+			if(kritSk == -1)
+				return;
+		}while(kritSk<1);
+		String[] kriteriji = new String[kritSk];
+		
+		for(int i=0; i<kriteriji.length; i++) {
+			do {
+				kriteriji[i] = virknesParbaude("Ievadi "+(i+1)+". kritēriju", "");
+				if(kriteriji[i] == null)
+					return;
+			} while(!kriteriji[i].matches("^[\\p{L} ]+$"));
+		}
+	}
 }

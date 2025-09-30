@@ -32,6 +32,9 @@ public class Main {
 		case 1:
 			Metodes.audzeknuIevade();
 			break;
+		case 2:
+			Metodes.kriterijuIevade();
+			break;
 		}
 		}while(true);
 	}
