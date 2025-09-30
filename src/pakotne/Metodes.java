@@ -49,5 +49,20 @@ public class Metodes {
 			}
 		}
 	}
-	
+	static void audzeknuIevade() {
+		int studSk;
+		do {
+			studSk = skaitlaParbaude("Cik studentiem aprēķināsi gala vērtējumu?", 1, Integer.MAX_VALUE);
+			if(studSk == -1)
+				return;
+		}while(studSk<1);
+		String[] studenti = new String[studSk];
+		
+		for(int i=0; i<studenti.length; i++) {
+			do {
+				studenti[i] = virknesParbaude("Ievadi "+(i+1)+". studentu", "");
+				if(studenti[i] == null)
+					return;
+			} while(!studenti[i].matches("^[\\p{L} ]+$"));
+		}
 }

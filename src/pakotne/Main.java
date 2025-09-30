@@ -30,7 +30,7 @@ public class Main {
 		}
 		switch(izvele) {
 		case 1:
-			GalvenaKlase.audzeknuIevade();
+			Metodes.audzeknuIevade();
 			break;
 		}
 		}while(true);
