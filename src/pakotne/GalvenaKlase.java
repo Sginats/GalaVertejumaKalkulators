@@ -1,5 +1,12 @@
 package pakotne;
-
+/*/uzdevumi :
+1. Programas kods jēgpilni ir izdalīts metodēs
+2. Programmas kods jēgpilni ir izdalīts vismaz divās atsevišķās klasēs
+3. Programmā ieviesta galvenā izvēlne un nodrošināta sekojoša funkcionalitāte: Ievadīt audzēkņus,
+Ievadīt kritērijus, Ievadīt kritēriju svarus, Ievadīt vērtējumus, Labot kritēriju, Labot kritērija svaru,
+Labot iegūto vērtējumu, Aprēķināt gala vērtējumu, Saglabāt rezultātus failā, Nolasīt rezultatus no
+faila
+*/
 import java.text.DecimalFormat;
 import java.util.Scanner;
 
