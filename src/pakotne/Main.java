@@ -50,15 +50,7 @@ public class Main {
 		case 7:
 			Metodes.vertejumaLabosana();
 			break;
-		case 8:
-			Metodes.galaVertejumaAprekins();
-			break;
-		case 9:
-			Metodes.saglabatFaila();
-			break;
-		case 10:
-			Metodes.nolasitNoFaila();
-			break;
+
 		}
 		}while(true);
 	}
