@@ -38,6 +38,27 @@ public class Main {
 		case 3:
 			Metodes.kriterijuSvaraIevade();
 			break;
+		case 4:
+			Metodes.vertejumuIevade();
+			break;
+		case 5:
+			Metodes.kriterijaLabosana();
+			break;
+		case 6:
+			Metodes.kriterijaSvaraLabosana();
+			break;
+		case 7:
+			Metodes.vertejumaLabosana();
+			break;
+		case 8:
+			Metodes.galaVertejumaAprekins();
+			break;
+		case 9:
+			Metodes.saglabatFaila();
+			break;
+		case 10:
+			Metodes.nolasitNoFaila();
+			break;
 		}
 		}while(true);
 	}
