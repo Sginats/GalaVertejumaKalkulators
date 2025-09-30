@@ -49,7 +49,7 @@ public class Metodes {
 			}
 		}
 	}
-	static void audzeknuIevade() {
+	public static void audzeknuIevade() {
 		int studSk;
 		do {
 			studSk = skaitlaParbaude("Cik studentiem aprēķināsi gala vērtējumu?", 1, Integer.MAX_VALUE);
@@ -66,7 +66,7 @@ public class Metodes {
 			} while(!studenti[i].matches("^[\\p{L} ]+$"));
 		}
 }
-	static void kriterijuIevade() {
+	public static void kriterijuIevade() {
 		int kritSk;
 		do {
 			kritSk = skaitlaParbaude("Kāds būs kritēriju skaits?", 1, Integer.MAX_VALUE);
@@ -127,4 +127,23 @@ static void vertejumuIevade() {
 		}
 	}
 }
+static void kriterijaLabosana() {
+	int kritSk;
+	do {
+		kritSk = skaitlaParbaude("Kāds būs jaunais kritēriju skaits?", 1, Integer.MAX_VALUE);
+		if(kritSk == -1)
+			return;
+	}while(kritSk<1);
+	String[] kriteriji = new String[kritSk];
+	
+	for(int i=0; i<kriteriji.length; i++) {
+		do {
+			kriteriji[i] = virknesParbaude("Ievadi "+(i+1)+". kritēriju", "");
+			if(kriteriji[i] == null)
+				return;
+		} while(!kriteriji[i].matches("^[\\p{L} ]+$"));
+	}
+		
+	}
+	
 }
