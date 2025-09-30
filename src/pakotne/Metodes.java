@@ -102,4 +102,29 @@ static void kriterijuSvaraIevade() {
 		maxSvars -= kriterijaSvars[i];
 	}
 }
+static void vertejumuIevade() {
+	int studSk;
+	do {
+		studSk = skaitlaParbaude("Cik studentiem aprēķināsi gala vērtējumu?", 1, Integer.MAX_VALUE);
+		if(studSk == -1)
+			return;
+	}while(studSk<1);
+	String[] studenti = new String[studSk];
+	
+	int kritSk;
+	do {
+		kritSk = skaitlaParbaude("Kāds būs kritēriju skaits?", 1, Integer.MAX_VALUE);
+		if(kritSk == -1)
+			return;
+	}while(kritSk<1);
+	int[][] kriterijaVertejums = new int[studSk][kritSk];
+	
+	for(int i=0; i<studenti.length; i++) {
+		for(int j=0; j<kriterijaVertejums[i].length; j++) {
+			kriterijaVertejums[i][j] = skaitlaParbaude("Ievadi "+(i+1)+". studenta "+(j+1)+". kritērija vērtējumu (0-100)", 0, 100);
+			if(kriterijaVertejums[i][j] == -1)
+				return;
+		}
+	}
+}
 }
